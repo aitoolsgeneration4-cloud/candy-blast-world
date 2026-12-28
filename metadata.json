@@ -1,0 +1,6 @@
+{
+  "name": "Candy Blast World",
+  "description": "A vibrant 50-level Match-3 candy puzzle game with glossy 3D candies, special boosters, sound effects, offline PWA support, and automatic progress saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

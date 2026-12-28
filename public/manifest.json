@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "Candy Blast World",
+  "short_name": "CandyBlast",
+  "description": "A vibrant 50-level Match-3 candy puzzle game with glossy 3D candies, special boosters, sound effects, and offline play.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#4c1130",
+  "background_color": "#fff5f7",
+  "categories": ["games", "entertainment", "puzzle"],
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
